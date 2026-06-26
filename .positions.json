@@ -1,0 +1,106 @@
+{
+  "button1": {
+    "row": 2.6,
+    "height": 1,
+    "width": 2
+  },
+  "container1": {
+    "row": 2.4,
+    "height": 0.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "containerTitle1": {
+    "container": "container1",
+    "rowGroup": "header",
+    "height": 0.6
+  },
+  "dateRange": {
+    "type": "stack",
+    "container": "container1",
+    "subcontainer": "51a1e",
+    "row": 1.4,
+    "height": 0.2,
+    "width": 5,
+    "stackPosition": {
+      "object": {
+        "ordinal": 3,
+        "widthType": "auto",
+        "width": 478,
+        "height": 40
+      }
+    }
+  },
+  "mainmenu1": {
+    "height": 0.4,
+    "width": 12
+  },
+  "radioGroup1": {
+    "type": "stack",
+    "container": "container1",
+    "subcontainer": "51a1e",
+    "height": 2.4,
+    "stackPosition": {
+      "object": {
+        "ordinal": 2,
+        "widthType": "fixed",
+        "width": 752,
+        "height": 96
+      }
+    }
+  },
+  "spacer1": {
+    "row": 0.4,
+    "height": 1,
+    "width": 12
+  },
+  "spacer2": {
+    "row": 2,
+    "height": 0.4,
+    "width": 12
+  },
+  "spacer3": {
+    "type": "stack",
+    "container": "container1",
+    "subcontainer": "51a1e",
+    "row": 1.2,
+    "height": 0.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fill",
+        "width": 1146,
+        "height": 8
+      }
+    }
+  },
+  "text1": {
+    "row": 1.4,
+    "height": 0.6,
+    "width": 5
+  },
+  "text2": {
+    "type": "stack",
+    "container": "container1",
+    "subcontainer": "51a1e",
+    "row": 0.6,
+    "height": 0.6,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "auto",
+        "width": 1146,
+        "height": 24
+      }
+    }
+  }
+}
